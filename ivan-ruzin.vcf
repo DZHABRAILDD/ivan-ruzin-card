@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Рузин;Иван;Алексеевич;;
+FN:Иван Рузин
+ORG:Клиника Emirida
+TITLE:Стоматолог-реставратор
+TEL;TYPE=WORK,VOICE:+74996493333
+NOTE:Телефон регистратуры клиники Emirida
+END:VCARD
